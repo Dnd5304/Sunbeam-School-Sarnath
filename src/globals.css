@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Dark mode */
+:root {
+  --background: oklch(0.98 0.005 184);
+  --foreground: oklch(0.15 0.01 184);
+  --primary: oklch(0.82 0.18 100);
+  --primary-foreground: oklch(0.15 0.01 184);
+}
+
+body {
+  @apply bg-background text-foreground font-sans;
+}
